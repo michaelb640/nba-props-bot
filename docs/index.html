@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NBA Props — Daily Picks</title>
+<style>
+  :root{--bg:#0e1116;--card:#161b22;--line:#262d36;--text:#e6edf3;--mute:#8b949e;--good:#3fb950;--bad:#f85149;--warn:#d29922;--accent:#58a6ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  main{max-width:980px;margin:0 auto;padding:24px 16px 60px}
+  h1{font-size:22px;margin:0}
+  h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:32px 0 12px;font-weight:600}
+  .sub{color:var(--mute);font-size:13px}
+  .warn{background:#2d2410;border:1px solid #5c4813;color:#f0c674;padding:10px 12px;border-radius:8px;margin:14px 0;font-size:13px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+  .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .player{font-weight:600;font-size:16px}
+  .meta{color:var(--mute);font-size:12px}
+  .call{font-size:18px;font-weight:700;margin:8px 0 4px}
+  .over{color:var(--good)} .under{color:#79c0ff}
+  .prob{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+  .bar{height:6px;background:var(--line);border-radius:3px;position:relative;margin:8px 0}
+  .bar i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--accent)}
+  .bar b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--warn)}
+  .why{font-size:12.5px;color:#c9d1d9;margin-top:6px}
+  .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:9px;border:1px solid var(--line);color:var(--mute);margin-right:4px}
+  .tag.p{border-color:#2f6f3e;color:var(--good)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .big{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
+  table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+  th{color:var(--mute);font-weight:500}
+  .hit{color:var(--good)} .miss{color:var(--bad)}
+  .empty{color:var(--mute);padding:20px;text-align:center}
+  footer{margin-top:40px;color:var(--mute);font-size:12px}
+  svg text{fill:var(--mute);font-size:11px}
+</style>
+</head>
+<body>
+<main>
+  <h1>NBA Props — Daily Picks</h1>
+  <div class="sub" id="sub">Loading…</div>
+  <div id="warnings"></div>
+
+  <h2>Suggested slips</h2>
+  <div class="grid" id="slips"></div>
+
+  <h2>Top picks today</h2>
+  <div class="sub" style="margin-bottom:10px">Hit probability, with the yellow mark at the 54.2% Flex breakeven. A pick needs 57.7% or more to be worth a 2-pick Power play.</div>
+  <div class="grid" id="picks"></div>
+
+  <h2>Track record (paper trading)</h2>
+  <div class="stats" id="record"></div>
+  <div class="card" style="margin-top:12px"><div class="meta">Cumulative units (each pick = 1 unit at Flex-breakeven odds)</div><div id="chart"></div></div>
+  <div class="grid" style="margin-top:12px">
+    <div class="card"><div class="meta">By stat</div><table id="bystat"></table></div>
+    <div class="card"><div class="meta">By confidence (is "60%" really 60%?)</div><table id="byconf"></table></div>
+  </div>
+
+  <h2>Recent picks</h2>
+  <div class="card"><table id="recent"></table></div>
+
+  <footer>Picks are model estimates, not guarantees. The track record above is the only proof that matters: don't stake real money until it beats the breakeven line over several hundred graded picks. Bet only what you can afford to lose. PrizePicks is not available in every state.</footer>
+</main>
+<script>
+const pct = x => (x*100).toFixed(1)+'%';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function load(f){ const r = await fetch(f+'?t='+Date.now()); return r.ok ? r.json() : null; }
+
+function pickCard(p, be){
+  return `<div class="card pick">
+    <div class="top"><span class="player">${esc(p.player)}</span><span class="meta">${esc(p.team)} ${p.home?'vs':'@'} ${esc(p.opp)} · ${esc(p.start)}</span></div>
+    <div class="top"><span class="call ${p.side==='Over'?'over':'under'}">${p.side} ${p.line} ${esc(p.stat)}</span><span class="prob">${pct(p.prob)}</span></div>
+    <div class="bar"><i style="width:${Math.min(100,p.prob*100)}%"></i><b style="left:${be.flex*100}%"></b></div>
+    <div>${p.power_ok?'<span class="tag p">Power-worthy</span>':''}<span class="tag">proj ${p.projection}</span>${p.market_prob!=null?`<span class="tag">books ${pct(p.market_prob)}</span>`:'<span class="tag">no book line</span>'}<span class="tag">model ${pct(p.model_prob)}</span>${p.alt_lines?.length?`<span class="tag">alt lines ${p.alt_lines.join(', ')}</span>`:''}</div>
+    <div class="why">${esc(p.reason)}</div></div>`;
+}
+
+(async () => {
+  const [d, h] = await Promise.all([load('picks.json'), load('history.json')]);
+  if(!d){ document.getElementById('sub').textContent = 'No data yet: the bot has not run.'; return; }
+  const upd = new Date(d.updated);
+  const stale = d.date !== new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'});
+  document.getElementById('sub').textContent = `${d.date} · ${d.games.length} games · ${d.scored} props scored · updated ${upd.toLocaleString()}`;
+  const warns = Object.entries(d.status||{}).filter(([k,v])=>!v.ok).map(([k,v])=>`<b>${esc(k)}</b>: ${esc(v.message)}`);
+  if(stale) warns.unshift('These picks are not from today. The morning run may have failed.');
+  document.getElementById('warnings').innerHTML = warns.map(w=>`<div class="warn">⚠ ${w}</div>`).join('');
+
+  const byId = Object.fromEntries(d.top.map(p=>[p.id,p]));
+  const slips = Object.entries(d.slips||{}).map(([k,s])=>{
+    const name = k==='power2' ? '2-pick Power (pays 3x)' : `${k.slice(4)}-pick Flex`;
+    const stat = k==='power2' ? `all hit: ${pct(s.all_hit)}` : `avg leg: ${pct(s.avg_prob)}`;
+    return `<div class="card"><div class="top"><b>${name}</b><span class="meta">${stat}</span></div>
+      ${s.legs.map(id=>{const p=byId[id];return `<div class="why">${esc(p.player)}: <span class="${p.side==='Over'?'over':'under'}">${p.side} ${p.line}</span> ${esc(p.stat)} (${pct(p.prob)})</div>`}).join('')}</div>`;
+  });
+  document.getElementById('slips').innerHTML = slips.join('') || '<div class="empty card">No slip clears the bar today. Skipping is a valid play.</div>';
+  document.getElementById('picks').innerHTML = d.top.map(p=>pickCard(p,d.breakeven)).join('') || '<div class="empty card">No picks above the cutoff today.</div>';
+
+  const s = h?.summary || {graded:0};
+  const rec = document.getElementById('record');
+  if(!s.graded){ rec.innerHTML = '<div class="card empty" style="grid-column:1/-1">No graded picks yet. Results appear the morning after each slate.</div>'; }
+  else {
+    const beat = s.hit_rate >= d.breakeven.flex;
+    rec.innerHTML = [
+      ['Record', `${s.hits}-${s.graded-s.hits}`],
+      ['Hit rate', `<span class="${beat?'hit':'miss'}">${pct(s.hit_rate)}</span>`],
+      ['Needed (Flex)', pct(d.breakeven.flex)],
+      ['Units', `<span class="${s.units>=0?'hit':'miss'}">${s.units>0?'+':''}${s.units}</span>`],
+      ['Sample', s.graded < 300 ? `${s.graded} <span class="meta">(too small to trust)</span>` : s.graded],
+    ].map(([k,v])=>`<div class="card"><div class="meta">${k}</div><div class="big">${v}</div></div>`).join('');
+    const pts = s.daily.map(r=>r.cum_units), W=900, H=160, P=28;
+    const lo=Math.min(0,...pts), hi=Math.max(0,...pts), sx=i=>P+(W-2*P)*(pts.length<2?0.5:i/(pts.length-1)), sy=v=>H-P-(H-2*P)*((v-lo)/((hi-lo)||1));
+    document.getElementById('chart').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%">
+      <line x1="${P}" x2="${W-P}" y1="${sy(0)}" y2="${sy(0)}" stroke="#30363d" stroke-dasharray="4 4"/>
+      <polyline fill="none" stroke="#58a6ff" stroke-width="2" points="${pts.map((v,i)=>sx(i)+','+sy(v)).join(' ')}"/>
+      <text x="${P}" y="${H-6}">${esc(s.daily[0].date)}</text><text x="${W-P}" y="${H-6}" text-anchor="end">${esc(s.daily.at(-1).date)}</text>
+      <text x="${W-P}" y="${sy(pts.at(-1))-6}" text-anchor="end">${pts.at(-1).toFixed(1)}u</text></svg>`;
+    const tbl = rows => '<tr><th></th><th>n</th><th>predicted</th><th>actual</th></tr>' + rows.map(r=>`<tr><td>${esc(r.group)}</td><td>${r.n}</td><td>${pct(r.pred)}</td><td class="${r.hit>=d.breakeven.flex?'hit':'miss'}">${pct(r.hit)}</td></tr>`).join('');
+    document.getElementById('bystat').innerHTML = tbl(s.by_stat);
+    document.getElementById('byconf').innerHTML = tbl(s.by_conf);
+  }
+  const recent = h?.recent || [];
+  document.getElementById('recent').innerHTML = recent.length ? '<tr><th>Date</th><th>Pick</th><th>Prob</th><th>Actual</th><th>Result</th></tr>' + recent.map(r=>
+    `<tr><td>${esc(r.date)}</td><td>${esc(r.player)} ${esc(r.side)} ${r.line} ${esc(r.stat)}</td><td>${pct(+r.prob)}</td><td>${r.actual===''?'–':r.actual}</td><td class="${esc(r.outcome)}">${esc(r.outcome||'pending')}</td></tr>`).join('') : '<tr><td class="empty">No picks logged yet.</td></tr>';
+})();
+</script>
+</body>
+</html>

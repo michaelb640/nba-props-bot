@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-14",
+ "updated": "2026-12-15T03:40:50Z",
+ "games": [
+  {
+   "game_id": "401910104",
+   "start_utc": "2026-12-15T00:00Z",
+   "start_et": "7:00 PM ET",
+   "home": "CHA",
+   "home_name": "Charlotte Hornets",
+   "away": "TOR",
+   "away_name": "Toronto Raptors",
+   "status": "STATUS_FINAL"
+  },
+  {
+   "game_id": "401910105",
+   "start_utc": "2026-12-15T00:00Z",
+   "start_et": "7:00 PM ET",
+   "home": "DET",
+   "home_name": "Detroit Pistons",
+   "away": "BKN",
+   "away_name": "Brooklyn Nets",
+   "status": "STATUS_FINAL"
+  },
+  {
+   "game_id": "401910106",
+   "start_utc": "2026-12-15T00:00Z",
+   "start_et": "7:00 PM ET",
+   "home": "ORL",
+   "home_name": "Orlando Magic",
+   "away": "PHI",
+   "away_name": "Philadelphia 76ers",
+   "status": "STATUS_FINAL"
+  },
+  {
+   "game_id": "401910107",
+   "start_utc": "2026-12-15T00:30Z",
+   "start_et": "7:30 PM ET",
+   "home": "BOS",
+   "home_name": "Boston Celtics",
+   "away": "WSH",
+   "away_name": "Washington Wizards",
+   "status": "STATUS_FINAL"
+  },
+  {
+   "game_id": "401910108",
+   "start_utc": "2026-12-15T01:00Z",
+   "start_et": "8:00 PM ET",
+   "home": "CHI",
+   "home_name": "Chicago Bulls",
+   "away": "MIA",
+   "away_name": "Miami Heat",
+   "status": "STATUS_FINAL"
+  },
+  {
+   "game_id": "401910109",
+   "start_utc": "2026-12-15T01:00Z",
+   "start_et": "8:00 PM ET",
+   "home": "DAL",
+   "home_name": "Dallas Mavericks",
+   "away": "MIL",
+   "away_name": "Milwaukee Bucks",
+   "status": "STATUS_FINAL"
+  },
+  {
+   "game_id": "401910110",
+   "start_utc": "2026-12-15T01:00Z",
+   "start_et": "8:00 PM ET",
+   "home": "MEM",
+   "home_name": "Memphis Grizzlies",
+   "away": "GS",
+   "away_name": "Golden State Warriors",
+   "status": "STATUS_IN_PROGRESS"
+  },
+  {
+   "game_id": "401910111",
+   "start_utc": "2026-12-15T01:30Z",
+   "start_et": "8:30 PM ET",
+   "home": "HOU",
+   "home_name": "Houston Rockets",
+   "away": "NY",
+   "away_name": "New York Knicks",
+   "status": "STATUS_IN_PROGRESS"
+  },
+  {
+   "game_id": "401910112",
+   "start_utc": "2026-12-15T02:00Z",
+   "start_et": "9:00 PM ET",
+   "home": "PHX",
+   "home_name": "Phoenix Suns",
+   "away": "ATL",
+   "away_name": "Atlanta Hawks",
+   "status": "STATUS_IN_PROGRESS"
+  },
+  {
+   "game_id": "401910113",
+   "start_utc": "2026-12-15T02:00Z",
+   "start_et": "9:00 PM ET",
+   "home": "UTAH",
+   "home_name": "Utah Jazz",
+   "away": "MIN",
+   "away_name": "Minnesota Timberwolves",
+   "status": "STATUS_IN_PROGRESS"
+  },
+  {
+   "game_id": "401910114",
+   "start_utc": "2026-12-15T03:00Z",
+   "start_et": "10:00 PM ET",
+   "home": "LAL",
+   "home_name": "Los Angeles Lakers",
+   "away": "NO",
+   "away_name": "New Orleans Pelicans",
+   "status": "STATUS_IN_PROGRESS"
+  }
+ ],
+ "top": [],
+ "slips": {},
+ "scored": 0,
+ "status": {
+  "lines": {
+   "ok": false,
+   "message": "No ODDS_API_KEY set and no --lines-file given",
+   "at": "2026-12-15T03:40:48Z"
+  },
+  "rank": {
+   "ok": true,
+   "message": "0 props scored, 0 above 56%; skipped {'no_stats': 0, 'not_on_slate': 0, 'out': 0, 'no_projection': 0}",
+   "at": "2026-12-15T03:40:49Z"
+  }
+ },
+ "breakeven": {
+  "flex": 0.542,
+  "power2": 0.5774
+ }
+}
