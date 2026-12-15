@@ -22,7 +22,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
-from common import (ET, LINES_JSON, MARKETS, et_date_str, get_json, load_env, norm_name,  # noqa: E402
+from common import (DATA, ET, LINES_JSON, MARKETS, et_date_str, get_json, load_env, norm_name,  # noqa: E402
                     update_status, utc_iso)
 
 API = "https://api.the-odds-api.com/v4/sports/basketball_nba"
@@ -103,6 +103,10 @@ def main() -> None:
         else:
             raise RuntimeError("No ODDS_API_KEY set and no --lines-file given")
         LINES_JSON.write_text(json.dumps({"date": args.date, "lines": lines}, indent=2))
+        if lines and not args.lines_file:  # archive real lines: builds the history the free tier lacks
+            arch = DATA / "lines"
+            arch.mkdir(exist_ok=True)
+            (arch / f"{args.date}.json").write_text(json.dumps(lines, separators=(",", ":")))
         print(msg)
         update_status("lines", bool(lines), msg if lines else "No PrizePicks lines found. " + msg)
     except Exception as e:

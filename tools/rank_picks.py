@@ -88,7 +88,7 @@ def main() -> None:
         played = box[(box["game_id"] == gid) & (box["team"] == team)]
         missing_min[team] = float(sum(recent_min.get(pid, 0) for pid in played["player_id"] if pid in out_ids))
 
-    picks, skipped = [], {"no_stats": 0, "not_on_slate": 0, "out": 0, "no_projection": 0}
+    picks, skipped = [], {"no_stats": 0, "not_on_slate": 0, "out": 0, "no_projection": 0, "likely_alt_line": 0}
     for ln in lines:
         r = by_name.get(ln["player_norm"])
         if r is None:
@@ -108,6 +108,11 @@ def main() -> None:
             continue
         anchor = float(np.median([b["point"] for b in ln["books"]])) if ln["books"] else pr.mean
         line, alts = standard_line(ln["pp_lines"], anchor)
+        # A line far from the sportsbooks (or, with no books, from our projection) is almost
+        # always a goblin/demon alt line: different payout, and only Overs allowed. Skip it.
+        if abs(line - anchor) / max(anchor, 4.0) > 0.2:
+            skipped["likely_alt_line"] += 1
+            continue
         m_over, m_under, push = p_over_under(pr.mean, pr.disp, line)
         m_over, m_under = shrink(m_over, params["model_shrink"]), shrink(m_under, params["model_shrink"])
         mk_over, mk_mu, n_books = market_probability(ln["books"], line, pr.disp)
