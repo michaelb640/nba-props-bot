@@ -106,7 +106,9 @@ def main() -> None:
         if lines and not args.lines_file:  # archive real lines: builds the history the free tier lacks
             arch = DATA / "lines"
             arch.mkdir(exist_ok=True)
-            (arch / f"{args.date}.json").write_text(json.dumps(lines, separators=(",", ":")))
+            # one file per run (slate date + ET fetch time), so line moves between runs are kept
+            stamp = datetime.now(ET).strftime("%Y%m%d-%H%M")
+            (arch / f"{args.date}_fetched-{stamp}.json").write_text(json.dumps(lines, separators=(",", ":")))
         print(msg)
         update_status("lines", bool(lines), msg if lines else "No PrizePicks lines found. " + msg)
     except Exception as e:
