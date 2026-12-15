@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "updated": "2026-12-15T03:48:56Z",
+ "date": "2026-12-15",
+ "updated": "2026-12-15T19:25:37Z",
  "games": [
   {
    "game_id": "401910115",
@@ -23,211 +23,34 @@
    "status": "STATUS_SCHEDULED"
   }
  ],
- "top": [
-  {
-   "id": "5041951-player_points",
-   "date": "2026-12-15",
-   "player": "Meleek Thomas",
-   "player_id": "5041951",
-   "team": "CLE",
-   "opp": "SA",
-   "home": true,
-   "game": "401910115",
-   "start": "8:00 PM ET",
-   "market": "player_points",
-   "stat": "Points",
-   "line": 7.5,
-   "alt_lines": [],
-   "side": "Over",
-   "prob": 0.6012,
-   "model_prob": 0.6631,
-   "market_prob": 0.5679,
-   "projection": 10.79,
-   "edge": 0.0592,
-   "power_ok": true,
-   "injury": "",
-   "reason": "L10 avg 10.9, season 11.9; projects 10.8 in ~22 min; 3 books imply 8.7"
-  },
-  {
-   "id": "3064290-player_points_rebounds_assists",
-   "date": "2026-12-15",
-   "player": "Aaron Gordon",
-   "player_id": "3064290",
-   "team": "DEN",
-   "opp": "POR",
-   "home": false,
-   "game": "401910116",
-   "start": "11:00 PM ET",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Rebs+Asts",
-   "line": 16.5,
-   "alt_lines": [],
-   "side": "Under",
-   "prob": 0.6001,
-   "model_prob": 0.6001,
-   "market_prob": null,
-   "projection": 14.85,
-   "edge": 0.0581,
-   "power_ok": true,
-   "injury": "",
-   "reason": "L10 avg 16.9, season 17.3; projects 14.8 in ~26 min; POR allows -3% to F"
-  },
-  {
-   "id": "3112335-player_points_rebounds_assists",
-   "date": "2026-12-15",
-   "player": "Nikola Jokic",
-   "player_id": "3112335",
-   "team": "DEN",
-   "opp": "POR",
-   "home": false,
-   "game": "401910116",
-   "start": "11:00 PM ET",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Rebs+Asts",
-   "line": 45.5,
-   "alt_lines": [],
-   "side": "Under",
-   "prob": 0.5992,
-   "model_prob": 0.5992,
-   "market_prob": null,
-   "projection": 42.44,
-   "edge": 0.0572,
-   "power_ok": true,
-   "injury": "",
-   "reason": "L10 avg 43.0, season 43.4; projects 42.4 in ~35 min; POR allows +3% to C"
-  },
-  {
-   "id": "5081727-player_points",
-   "date": "2026-12-15",
-   "player": "Sidy Cissoko",
-   "player_id": "5081727",
-   "team": "POR",
-   "opp": "DEN",
-   "home": true,
-   "game": "401910116",
-   "start": "11:00 PM ET",
-   "market": "player_points",
-   "stat": "Points",
-   "line": 8.5,
-   "alt_lines": [],
-   "side": "Under",
-   "prob": 0.5872,
-   "model_prob": 0.5872,
-   "market_prob": null,
-   "projection": 7.79,
-   "edge": 0.0452,
-   "power_ok": true,
-   "injury": "",
-   "reason": "L10 avg 7.9, season 7.9; projects 7.8 in ~27 min"
-  },
-  {
-   "id": "3978-player_points_rebounds_assists",
-   "date": "2026-12-15",
-   "player": "DeMar DeRozan",
-   "player_id": "3978",
-   "team": "DEN",
-   "opp": "POR",
-   "home": false,
-   "game": "401910116",
-   "start": "11:00 PM ET",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Rebs+Asts",
-   "line": 14.5,
-   "alt_lines": [],
-   "side": "Under",
-   "prob": 0.5756,
-   "model_prob": 0.5756,
-   "market_prob": null,
-   "projection": 13.52,
-   "edge": 0.0336,
-   "power_ok": false,
-   "injury": "",
-   "reason": "L10 avg 14.9, season 14.4; projects 13.5 in ~21 min"
-  },
-  {
-   "id": "5104157-player_points_rebounds_assists",
-   "date": "2026-12-15",
-   "player": "Victor Wembanyama",
-   "player_id": "5104157",
-   "team": "SA",
-   "opp": "CLE",
-   "home": false,
-   "game": "401910115",
-   "start": "8:00 PM ET",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Rebs+Asts",
-   "line": 48.5,
-   "alt_lines": [],
-   "side": "Over",
-   "prob": 0.5676,
-   "model_prob": 0.6718,
-   "market_prob": 0.5115,
-   "projection": 57.55,
-   "edge": 0.0256,
-   "power_ok": false,
-   "injury": "",
-   "reason": "L10 avg 53.6, season 47.7; projects 57.6 in ~38 min; 3 books imply 49.6; +2.2 min (teammates out)"
-  },
-  {
-   "id": "3138196-player_points",
-   "date": "2026-12-15",
-   "player": "Cameron Johnson",
-   "player_id": "3138196",
-   "team": "DEN",
-   "opp": "POR",
-   "home": false,
-   "game": "401910116",
-   "start": "11:00 PM ET",
-   "market": "player_points",
-   "stat": "Points",
-   "line": 11.5,
-   "alt_lines": [],
-   "side": "Under",
-   "prob": 0.5611,
-   "model_prob": 0.5611,
-   "market_prob": null,
-   "projection": 10.97,
-   "edge": 0.0191,
-   "power_ok": false,
-   "injury": "",
-   "reason": "L10 avg 13.4, season 12.4; projects 11.0 in ~26 min; POR allows -5% to F"
-  }
- ],
- "slips": {
-  "power2": {
-   "legs": [
-    "5041951-player_points",
-    "3064290-player_points_rebounds_assists"
-   ],
-   "all_hit": 0.3607801199999999
-  }
- },
- "scored": 48,
+ "top": [],
+ "slips": {},
+ "scored": 52,
  "status": {
   "stats": {
    "ok": true,
-   "message": "0 new games, 8141 player-games total",
-   "at": "2026-12-15T03:48:51Z"
+   "message": "11 new games, 8385 player-games total",
+   "at": "2026-12-15T19:25:32Z"
   },
   "grade": {
    "ok": true,
    "message": "no history yet",
-   "at": "2026-12-15T03:48:51Z"
+   "at": "2026-12-15T19:25:33Z"
   },
   "slate": {
    "ok": true,
-   "message": "2 games on 2026-12-15, 92 injury entries",
-   "at": "2026-12-15T03:48:52Z"
+   "message": "2 games on 2026-12-15, 98 injury entries",
+   "at": "2026-12-15T19:25:33Z"
   },
   "lines": {
    "ok": true,
-   "message": "2 events, 57 PrizePicks props, 492 API credits left",
-   "at": "2026-12-15T03:48:52Z"
+   "message": "2 events, 57 PrizePicks props, 488 API credits left",
+   "at": "2026-12-15T19:25:34Z"
   },
   "rank": {
    "ok": true,
-   "message": "48 props scored, 7 above 56%; skipped {'no_stats': 0, 'not_on_slate': 0, 'out': 0, 'no_projection': 2, 'likely_alt_line': 7}",
-   "at": "2026-12-15T03:48:55Z"
+   "message": "52 props scored, 0 above 56%; skipped {'no_stats': 0, 'not_on_slate': 0, 'out': 0, 'no_projection': 2, 'likely_alt_line': 3}",
+   "at": "2026-12-15T19:25:37Z"
   }
  },
  "breakeven": {
