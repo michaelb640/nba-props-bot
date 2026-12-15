@@ -2,7 +2,7 @@ name: Daily NBA picks
 
 on:
   schedule:
-    - cron: "0 15 * * *"   # 10:00 ET in winter (11:00 during daylight time)
+    - cron: "0 22 * * *"   # 5pm ET in winter (6pm during daylight time). Books have posted props, injury news is mostly out
   workflow_dispatch:         # "Run workflow" button on GitHub
     inputs:
       date:

@@ -1,11 +1,11 @@
 # Workflow: Daily NBA PrizePicks picks
 
 ## Objective
-Every morning, score every PrizePicks NBA line, publish the most probable overs/unders to the
+Every afternoon, score every PrizePicks NBA line, publish the most probable overs/unders to the
 dashboard (GitHub Pages, `docs/`), and grade yesterday's picks so the track record stays honest.
 
 ## Runs automatically
-`.github/workflows/daily.yml`, at 15:00 UTC (10am ET in winter). Manual run: GitHub → Actions →
+`.github/workflows/daily.yml`, at 22:00 UTC (5pm ET in winter, 6pm in summer). GitHub can start scheduled runs 10–30 min late. Manual run: GitHub → Actions →
 "Daily NBA picks" → Run workflow. Locally, run the same steps from the repo root:
 
 | # | Tool | Output |
@@ -36,12 +36,18 @@ Headline list: one prop per player, prob ≥ 56%, players with any injury tag ex
 Slips: 2-pick Power uses only picks ≥ 57.7%, from different games. Flex uses at most 2 legs per game.
 
 ## Known constraints / lessons
+- **Run time is 5pm ET on purpose.** Moved from 10am: by late afternoon the books have posted their
+  props, most injury news is out and lines have settled, so the comparison is fresher for the same credits.
+  Cost: games that tip before the run (Christmas Day, some weekend afternoons) are skipped.
+  For those days, use Run workflow by hand in the morning.
+- The bot checks once a day, so it catches slow PrizePicks-vs-books differences, not the fast ones
+  right after news. Real-time checking would need a paid Odds API plan.
 - **PrizePicks' own API (api.prizepicks.com) is behind a captcha bot-check.** Don't scrape it.
   The Odds API's `prizepicks` bookmaker is the legitimate source.
 - **ESPN returns 403 when the User-Agent contains "bot".** `common.UA` sends only an Accept header.
 - Naming ≤10 bookmakers is billed as 1 region (cheaper than `regions=us,us_dfs`).
 - PrizePicks may post goblin/demon alt lines. The line closest to the sportsbook consensus is treated
-  as standard; the alts are shown but not scored.
+  as standard. Any line more than 20% from the books (or our projection) is skipped as a likely alt.
 - The "teammates out" minutes boost is capped at +4 min. There's no historical injury data to backtest it.
 - Backtest (2025-26, stand-in lines): calibration is good after shrink 0.687. Hit rates there are
   inflated: stand-in lines sit above the median, so unders look easy. Trust only graded live history.
