@@ -35,7 +35,9 @@ DEFAULT_MARKETS = "player_points,player_points_rebounds_assists"
 
 def fetch_odds_api(date: str, key: str, markets: list[str]) -> tuple[list[dict], str]:
     day = datetime.strptime(date, "%Y-%m-%d").replace(tzinfo=ET)
-    params = {"apiKey": key, "commenceTimeFrom": utc_iso(day + timedelta(hours=6)),
+    # skip games already started (their props are off the board; calling them wastes credits)
+    start_from = max(day + timedelta(hours=6), datetime.now(ET))
+    params = {"apiKey": key, "commenceTimeFrom": utc_iso(start_from),
               "commenceTimeTo": utc_iso(day + timedelta(hours=30))}
     events = get_json(f"{API}/events", params).json()  # free call
     lines: dict[tuple, dict] = {}

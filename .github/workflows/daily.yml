@@ -3,7 +3,12 @@ name: Daily NBA picks
 on:
   schedule:
     - cron: "0 15 * * *"   # 10:00 ET in winter (11:00 during daylight time)
-  workflow_dispatch: {}     # "Run workflow" button on GitHub
+  workflow_dispatch:         # "Run workflow" button on GitHub
+    inputs:
+      date:
+        description: "Slate date YYYY-MM-DD (blank = today, ET)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -32,10 +37,10 @@ jobs:
       - name: Grade yesterday's picks
         run: python tools/grade_picks.py
       - name: Today's games and injuries
-        run: python tools/fetch_slate.py
+        run: python tools/fetch_slate.py ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
       - name: PrizePicks + sportsbook lines
         continue-on-error: true
-        run: python tools/fetch_lines.py
+        run: python tools/fetch_lines.py ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
       - name: Score and rank
         continue-on-error: true
         run: python tools/rank_picks.py
