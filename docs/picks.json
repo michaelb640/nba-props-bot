@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "2026-12-15T03:40:50Z",
+ "updated": "2026-12-15T03:42:34Z",
  "games": [
   {
    "game_id": "401910104",
@@ -70,7 +70,7 @@
    "home_name": "Memphis Grizzlies",
    "away": "GS",
    "away_name": "Golden State Warriors",
-   "status": "STATUS_IN_PROGRESS"
+   "status": "STATUS_FINAL"
   },
   {
    "game_id": "401910111",
@@ -117,15 +117,30 @@
  "slips": {},
  "scored": 0,
  "status": {
+  "stats": {
+   "ok": true,
+   "message": "0 new games, 8141 player-games total",
+   "at": "2026-12-15T03:42:32Z"
+  },
+  "grade": {
+   "ok": true,
+   "message": "no history yet",
+   "at": "2026-12-15T03:42:33Z"
+  },
+  "slate": {
+   "ok": true,
+   "message": "11 games on 2026-12-14, 91 injury entries",
+   "at": "2026-12-15T03:42:33Z"
+  },
   "lines": {
    "ok": false,
    "message": "No ODDS_API_KEY set and no --lines-file given",
-   "at": "2026-12-15T03:40:48Z"
+   "at": "2026-12-15T03:42:33Z"
   },
   "rank": {
    "ok": true,
    "message": "0 props scored, 0 above 56%; skipped {'no_stats': 0, 'not_on_slate': 0, 'out': 0, 'no_projection': 0}",
-   "at": "2026-12-15T03:40:49Z"
+   "at": "2026-12-15T03:42:34Z"
   }
  },
  "breakeven": {
