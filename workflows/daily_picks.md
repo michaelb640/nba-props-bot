@@ -30,7 +30,11 @@ Recent-weighted per-minute rate × projected minutes × opponent-allowed factor 
 → negative binomial with the player's own dispersion → P(over). Model probability is shrunk toward 50%
 by `model_shrink` (in `data/calibration.json`, fit by the backtest). When sportsbooks list the prop, each
 is de-vigged, converted to an implied mean, and evaluated at the PrizePicks line. The blend is
-65% market and 35% model (`market_weight`).
+65% market and 35% model (`market_weight`). With no sportsbook line, the PrizePicks line itself is
+treated as a ~50/50 market at 35% weight (`pp_line_weight`), so model-only picks don't outrank
+book-confirmed ones on model confidence alone (added 2026-12-16: the first day's top 5 were all model-only).
+That 35% is a judgment call, not fitted: revisit once graded history has ~100+ model-only picks
+(their reason says "no sportsbook line").
 
 Headline list: one prop per player, prob ≥ 56%, players with any injury tag excluded.
 Slips: 2-pick Power uses only picks ≥ 57.7%, from different games. Flex uses at most 2 legs per game.

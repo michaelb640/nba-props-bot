@@ -121,7 +121,11 @@ def main() -> None:
             p_over = w * mk_over + (1 - w) * m_over
             p_under = w * (1 - mk_over - push) + (1 - w) * m_under
         else:
-            p_over, p_under = m_over, m_under
+            # No sportsbook to confirm: treat the PrizePicks line as a weaker ~50/50 market so
+            # model-only picks don't outrank book-confirmed ones on model confidence alone.
+            w = params["pp_line_weight"]
+            p_over = w * (1 - push) / 2 + (1 - w) * m_over
+            p_under = w * (1 - push) / 2 + (1 - w) * m_under
         side = "Over" if p_over >= p_under else "Under"
         prob = max(p_over, p_under)
 
@@ -132,6 +136,8 @@ def main() -> None:
             reason.append(f"{opp} allows {(pr.opp_factor - 1) * 100:+.0f}% to {r.pos or 'his position'}")
         if mk_mu is not None:
             reason.append(f"{n_books} books imply {mk_mu:.1f}")
+        else:
+            reason.append("no sportsbook line (model only)")
         reason += pr.notes
         inj = inj_status.get(r.player_id)
         picks.append({

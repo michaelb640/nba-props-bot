@@ -24,6 +24,7 @@ CALIBRATION_JSON = DATA / "calibration.json"
 DEFAULTS = {
     "model_shrink": 0.85,    # pull model probabilities toward 50% (backtest refits this)
     "market_weight": 0.65,   # weight on the sportsbook-implied probability when available
+    "pp_line_weight": 0.35,  # no books: weight on the PrizePicks line itself as a ~50/50 market (judgment, not fitted)
     "rate_recent_weight": 0.6,
     "opp_shrink_games": 15,
     "disp_shrink_games": 20,
