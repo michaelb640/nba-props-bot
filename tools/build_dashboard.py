@@ -21,6 +21,8 @@ WIN_UNITS = 1 / BREAKEVEN_FLEX - 1  # flex-equivalent payout per winning leg
 
 def log_picks(top: list[dict], date: str) -> pd.DataFrame:
     hist = load_history()
+    if not top:  # no lines this run: keep any picks an earlier run logged for this date
+        return hist
     # replace today's ungraded rows (a re-run may change them); keep anything already graded
     hist = hist[~((hist["date"] == date) & (hist["outcome"].fillna("") == ""))]
     new = pd.DataFrame([{c: p.get(c) for c in HIST_COLS} for p in top], columns=HIST_COLS)
@@ -59,8 +61,8 @@ def main() -> None:
     picks = json.loads(PICKS_JSON.read_text()) if PICKS_JSON.exists() else {"date": date, "top": [], "slips": {}}
     slate = json.loads(SLATE_JSON.read_text()) if SLATE_JSON.exists() else {"games": []}
     status = json.loads(STATUS_JSON.read_text()) if STATUS_JSON.exists() else {}
-    if picks.get("date") == date:
-        hist = log_picks(picks["top"], date)
+    if picks.get("date"):  # log under the slate's date (a late-night run may target tomorrow's slate)
+        hist = log_picks(picks["top"], picks["date"])
     else:
         hist = load_history()
     recent = hist.sort_values("date", ascending=False).head(60).fillna("").to_dict("records")

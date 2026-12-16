@@ -1,1 +1,8 @@
 date,id,player,player_id,team,opp,game,market,stat,line,side,prob,model_prob,market_prob,projection,actual,outcome
+2026-12-15,5041951-player_points,Meleek Thomas,5041951,CLE,SA,401910115,player_points,Points,7.5,Over,0.6012,0.6631,0.5679,10.79,,
+2026-12-15,3064290-player_points_rebounds_assists,Aaron Gordon,3064290,DEN,POR,401910116,player_points_rebounds_assists,Pts+Rebs+Asts,16.5,Under,0.6001,0.6001,,14.85,,
+2026-12-15,3112335-player_points_rebounds_assists,Nikola Jokic,3112335,DEN,POR,401910116,player_points_rebounds_assists,Pts+Rebs+Asts,45.5,Under,0.5992,0.5992,,42.44,,
+2026-12-15,5081727-player_points,Sidy Cissoko,5081727,POR,DEN,401910116,player_points,Points,8.5,Under,0.5872,0.5872,,7.79,,
+2026-12-15,3978-player_points_rebounds_assists,DeMar DeRozan,3978,DEN,POR,401910116,player_points_rebounds_assists,Pts+Rebs+Asts,14.5,Under,0.5756,0.5756,,13.52,,
+2026-12-15,5104157-player_points_rebounds_assists,Victor Wembanyama,5104157,SA,CLE,401910115,player_points_rebounds_assists,Pts+Rebs+Asts,48.5,Over,0.5676,0.6718,0.5115,57.55,,
+2026-12-15,3138196-player_points,Cameron Johnson,3138196,DEN,POR,401910116,player_points,Points,11.5,Under,0.5611,0.5611,,10.97,,
