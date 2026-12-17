@@ -5,7 +5,12 @@ Every morning, score every PrizePicks NBA line, publish the most probable overs/
 dashboard (GitHub Pages, `docs/`), and grade yesterday's picks so the track record stays honest.
 
 ## Runs automatically
-`.github/workflows/daily.yml`, at 15:00 UTC (10am ET in winter, 11am in summer). GitHub can start scheduled runs 10–30 min late. Manual run: GitHub → Actions →
+`.github/workflows/daily.yml`, at 14:47 UTC (9:47am ET / 6:47am PT in winter, an hour later in summer).
+The user is on Pacific time. GitHub can start scheduled runs late: on 2026-12-16 the 15:00 UTC run started
+7.5 hours late, re-pulled moved lines and replaced the morning's picks. So the schedule now sits off the
+top of the hour, and a `check` job skips any scheduled run when `docs/picks.json` already has picks for
+today (ET). If the morning run found no lines, a late run still goes ahead. Manual runs always go ahead and
+replace that day's ungraded picks. Manual run: GitHub → Actions →
 "Daily NBA picks" → Run workflow. Locally, run the same steps from the repo root:
 
 | # | Tool | Output |
@@ -40,7 +45,7 @@ Headline list: one prop per player, prob ≥ 56%, players with any injury tag ex
 Slips: 2-pick Power uses only picks ≥ 57.7%, from different games. Flex uses at most 2 legs per game.
 
 ## Known constraints / lessons
-- **Run time is 10am ET on purpose (decided 2026-12-15).** We tried 5pm, then switched back after the
+- **Run time is ~10am ET on purpose (decided 2026-12-15).** We tried 5pm, then switched back after the
   first slate: all 4 tracked picks (Wembanyama O, DeRozan U, Cissoko U, M. Thomas O) saw PrizePicks
   move its line toward our side after the run. Submitted lineups keep their lines, so the edge comes from
   playing early lines before they move. Players who don't play are removed, not graded as losses. The

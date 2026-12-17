@@ -2,7 +2,9 @@ name: Daily NBA picks
 
 on:
   schedule:
-    - cron: "0 15 * * *"   # 10am ET in winter (11am in summer): catch PrizePicks lines before they move
+    # 14:47 UTC = 9:47am ET / 6:47am PT in winter (an hour later in summer): catch PrizePicks lines
+    # before they move. Off the top of the hour on purpose: GitHub delays :00 schedules the most.
+    - cron: "47 14 * * *"
   workflow_dispatch:         # "Run workflow" button on GitHub
     inputs:
       date:
@@ -18,7 +20,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    # A scheduled run that GitHub starts hours late must not overwrite picks already posted
+    # (and played) today, or spend API credits again. Manual runs always go ahead.
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: guard
+        run: |
+          skip=false
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            skip=$(python3 -c "
+          import json, datetime, zoneinfo
+          d = json.load(open('docs/picks.json'))
+          today = datetime.datetime.now(zoneinfo.ZoneInfo('America/New_York')).strftime('%Y-%m-%d')
+          print('true' if d.get('date') == today and d.get('top') else 'false')")
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+          [ "$skip" = true ] && echo "::notice::Today's picks are already posted; skipping this scheduled run." || true
+
   picks:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
