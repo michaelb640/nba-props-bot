@@ -6,14 +6,24 @@ date,id,player,player_id,team,opp,game,market,stat,line,side,prob,model_prob,mar
 2026-12-15,3978-player_points_rebounds_assists,DeMar DeRozan,3978,DEN,POR,401910116,player_points_rebounds_assists,Pts+Rebs+Asts,14.5,Under,0.5756,0.5756,,13.52,22.0,miss
 2026-12-15,5104157-player_points_rebounds_assists,Victor Wembanyama,5104157,SA,CLE,401910115,player_points_rebounds_assists,Pts+Rebs+Asts,48.5,Over,0.5676,0.6718,0.5115,57.55,52.0,hit
 2026-12-15,3138196-player_points,Cameron Johnson,3138196,DEN,POR,401910116,player_points,Points,11.5,Under,0.5611,0.5611,,10.97,9.0,hit
-2026-12-16,5041951-player_points,Meleek Thomas,5041951,CLE,ORL,401910121,player_points,Points,6.5,Over,0.5988,0.6652,0.5631,9.59,,
-2026-12-16,4395628-player_points_rebounds_assists,Zion Williamson,4395628,NO,NY,401910126,player_points_rebounds_assists,Pts+Rebs+Asts,29.5,Over,0.5853,0.665,0.5424,34.8,,
-2026-12-16,4277961-player_points_rebounds_assists,Jaren Jackson Jr.,4277961,UTAH,CHI,401910124,player_points_rebounds_assists,Pts+Rebs+Asts,17.5,Over,0.5797,0.7289,0.4994,25.29,,
-2026-12-16,4395712-player_points,Andrew Nembhard,4395712,IND,GS,401910120,player_points,Points,13.5,Under,0.5707,0.6071,0.5511,11.94,,
-2026-12-16,4278355-player_points_rebounds_assists,Obi Toppin,4278355,IND,GS,401910120,player_points_rebounds_assists,Pts+Rebs+Asts,13.5,Over,0.5696,0.6071,,16.23,,
-2026-12-16,4600663-player_points_rebounds_assists,Zach Edey,4600663,MEM,MIA,401910125,player_points_rebounds_assists,Pts+Rebs+Asts,19.5,Under,0.5656,0.601,,17.62,,
-2026-12-16,3136195-player_points,Karl-Anthony Towns,3136195,NY,NO,401910126,player_points,Points,20.5,Over,0.5653,0.5854,0.5545,23.01,,
-2026-12-16,5105839-player_points,Brice Sensabaugh,5105839,UTAH,CHI,401910124,player_points,Points,10.5,Over,0.5649,0.6829,0.5013,17.67,,
-2026-12-16,4065804-player_points_rebounds_assists,Sam Hauser,4065804,BOS,WSH,401910117,player_points_rebounds_assists,Pts+Rebs+Asts,11.5,Over,0.5628,0.5967,,13.97,,
-2026-12-16,2530530-player_points_rebounds_assists,T.J. McConnell,2530530,IND,GS,401910120,player_points_rebounds_assists,Pts+Rebs+Asts,14.5,Over,0.5616,0.463,0.6146,14.36,,
-2026-12-16,4432165-player_points,Jalen Suggs,4432165,ORL,CLE,401910121,player_points,Points,14.5,Under,0.5615,0.6701,0.503,11.09,,
+2026-12-16,5041951-player_points,Meleek Thomas,5041951,CLE,ORL,401910121,player_points,Points,6.5,Over,0.5988,0.6652,0.5631,9.59,8.0,hit
+2026-12-16,4395628-player_points_rebounds_assists,Zion Williamson,4395628,NO,NY,401910126,player_points_rebounds_assists,Pts+Rebs+Asts,29.5,Over,0.5853,0.665,0.5424,34.8,35.0,hit
+2026-12-16,4277961-player_points_rebounds_assists,Jaren Jackson Jr.,4277961,UTAH,CHI,401910124,player_points_rebounds_assists,Pts+Rebs+Asts,17.5,Over,0.5797,0.7289,0.4994,25.29,14.0,miss
+2026-12-16,4395712-player_points,Andrew Nembhard,4395712,IND,GS,401910120,player_points,Points,13.5,Under,0.5707,0.6071,0.5511,11.94,8.0,hit
+2026-12-16,4278355-player_points_rebounds_assists,Obi Toppin,4278355,IND,GS,401910120,player_points_rebounds_assists,Pts+Rebs+Asts,13.5,Over,0.5696,0.6071,,16.23,21.0,hit
+2026-12-16,4600663-player_points_rebounds_assists,Zach Edey,4600663,MEM,MIA,401910125,player_points_rebounds_assists,Pts+Rebs+Asts,19.5,Under,0.5656,0.601,,17.62,12.0,hit
+2026-12-16,3136195-player_points,Karl-Anthony Towns,3136195,NY,NO,401910126,player_points,Points,20.5,Over,0.5653,0.5854,0.5545,23.01,16.0,miss
+2026-12-16,5105839-player_points,Brice Sensabaugh,5105839,UTAH,CHI,401910124,player_points,Points,10.5,Over,0.5649,0.6829,0.5013,17.67,13.0,hit
+2026-12-16,4065804-player_points_rebounds_assists,Sam Hauser,4065804,BOS,WSH,401910117,player_points_rebounds_assists,Pts+Rebs+Asts,11.5,Over,0.5628,0.5967,,13.97,18.0,hit
+2026-12-16,2530530-player_points_rebounds_assists,T.J. McConnell,2530530,IND,GS,401910120,player_points_rebounds_assists,Pts+Rebs+Asts,14.5,Over,0.5616,0.463,0.6146,14.36,18.0,hit
+2026-12-16,4432165-player_points,Jalen Suggs,4432165,ORL,CLE,401910121,player_points,Points,14.5,Under,0.5615,0.6701,0.503,11.09,11.0,hit
+2026-12-17,4278594-player_points_rebounds_assists,Naji Marshall,4278594,DAL,PHI,401910131,player_points_rebounds_assists,Pts+Rebs+Asts,18.5,Under,0.5894,0.7395,0.5086,12.61,,
+2026-12-17,3149673-player_points,Pascal Siakam,3149673,IND,POR,401910130,player_points,Points,22.5,Under,0.5859,0.6811,0.5347,18.37,,
+2026-12-17,4873153-player_points,Morez Johnson Jr.,4873153,DAL,PHI,401910131,player_points,Points,10.5,Under,0.5781,0.7044,0.5101,7.4,,
+2026-12-17,5149077-player_points,Kingston Flemings,5149077,ATL,DEN,401910132,player_points,Points,12.5,Under,0.5754,0.6933,0.5118,8.71,,
+2026-12-17,5211175-player_points_rebounds_assists,Zaccharie Risacher,5211175,DAL,PHI,401910131,player_points_rebounds_assists,Pts+Rebs+Asts,17.5,Under,0.575,0.6697,0.5241,13.8,,
+2026-12-17,4593125-player_points,Santi Aldama,4593125,DAL,PHI,401910131,player_points,Points,7.5,Under,0.5686,0.6056,,6.55,,
+2026-12-17,4278039-player_points_rebounds_assists,Nickeil Alexander-Walker,4278039,ATL,DEN,401910132,player_points_rebounds_assists,Pts+Rebs+Asts,29.5,Under,0.5677,0.6575,0.5193,25.59,,
+2026-12-17,1966-player_points,LeBron James,1966,PHI,DAL,401910131,player_points,Points,15.5,Over,0.562,0.6202,0.5307,18.62,,
+2026-12-17,4066211-player_points_rebounds_assists,Robert Williams III,4066211,POR,IND,401910130,player_points_rebounds_assists,Pts+Rebs+Asts,13.5,Under,0.5617,0.5949,,12.19,,
+2026-12-17,4397020-player_points,Luguentz Dort,4397020,ATL,DEN,401910132,player_points,Points,11.5,Under,0.5612,0.6487,0.5141,9.17,,
