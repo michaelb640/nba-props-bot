@@ -2,9 +2,15 @@ name: Daily NBA picks
 
 on:
   schedule:
-    # 14:47 UTC = 9:47am ET / 6:47am PT in winter (an hour later in summer): catch PrizePicks lines
-    # before they move. Off the top of the hour on purpose: GitHub delays :00 schedules the most.
+    # 9:47–11:07am ET / 6:47–8:07am PT in winter (an hour later in summer): catch PrizePicks lines
+    # before they move. GitHub often starts scheduled runs hours late (the single 14:47 trigger kept
+    # firing ~2pm ET), so there are five triggers; the first one GitHub actually starts does the work
+    # and the `check` job skips the rest at no credit cost. Off the top of the hour on purpose.
     - cron: "47 14 * * *"
+    - cron: "7 15 * * *"
+    - cron: "27 15 * * *"
+    - cron: "47 15 * * *"
+    - cron: "7 16 * * *"
   workflow_dispatch:         # "Run workflow" button on GitHub
     inputs:
       date:

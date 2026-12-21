@@ -5,11 +5,12 @@ Every morning, score every PrizePicks NBA line, publish the most probable overs/
 dashboard (GitHub Pages, `docs/`), and grade yesterday's picks so the track record stays honest.
 
 ## Runs automatically
-`.github/workflows/daily.yml`, at 14:47 UTC (9:47am ET / 6:47am PT in winter, an hour later in summer).
-The user is on Pacific time. GitHub can start scheduled runs late: on 2026-12-16 the 15:00 UTC run started
-7.5 hours late, re-pulled moved lines and replaced the morning's picks. So the schedule now sits off the
-top of the hour, and a `check` job skips any scheduled run when `docs/picks.json` already has picks for
-today (ET). If the morning run found no lines, a late run still goes ahead. Manual runs always go ahead and
+`.github/workflows/daily.yml`, five triggers from 14:47 to 16:07 UTC (9:47–11:07am ET / 6:47–8:07am PT in
+winter, an hour later in summer). The user is on Pacific time. GitHub can start scheduled runs late: on
+2026-12-16 the 15:00 UTC run started 7.5 hours late, re-pulled moved lines and replaced the morning's picks.
+Dec 17–20 the single 14:47 trigger still started at ~19:00 UTC (2pm ET), every day. So there are now five
+triggers: the first one GitHub actually starts does the work, and a `check` job skips any scheduled run when
+`docs/picks.json` already has picks for today (ET), so the extras cost no credits. If the morning run found no lines, a late run still goes ahead. Manual runs always go ahead and
 replace that day's ungraded picks. Manual run: GitHub → Actions →
 "Daily NBA picks" → Run workflow. Locally, run the same steps from the repo root:
 
