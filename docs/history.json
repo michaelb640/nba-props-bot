@@ -1,10 +1,10 @@
 {
  "summary": {
-  "graded": 82,
-  "hits": 49,
-  "hit_rate": 0.5976,
-  "avg_pred": 0.575,
-  "units": 8.41,
+  "graded": 93,
+  "hits": 53,
+  "hit_rate": 0.5699,
+  "avg_pred": 0.5751,
+  "units": 4.79,
   "pushes": 0,
   "voids": 1,
   "daily": [
@@ -63,48 +63,55 @@
     "n": 4,
     "units": 1.535,
     "cum_units": 8.406
+   },
+   {
+    "date": "2026-12-23",
+    "hits": 4,
+    "n": 11,
+    "units": -3.62,
+    "cum_units": 4.786
    }
   ],
   "by_stat": [
    {
     "group": "Points",
-    "n": 36,
-    "hit": 0.5,
+    "n": 42,
+    "hit": 0.452,
     "pred": 0.577
    },
    {
     "group": "Pts+Rebs+Asts",
-    "n": 46,
-    "hit": 0.674,
+    "n": 51,
+    "hit": 0.667,
     "pred": 0.574
    }
   ],
   "by_side": [
    {
     "group": "Over",
-    "n": 25,
-    "hit": 0.6,
-    "pred": 0.575
+    "n": 26,
+    "hit": 0.577,
+    "pred": 0.574
    },
    {
     "group": "Under",
-    "n": 57,
-    "hit": 0.596,
+    "n": 67,
+    "hit": 0.567,
     "pred": 0.575
    }
   ],
   "by_conf": [
    {
     "group": "[0.5, 0.58)",
-    "n": 63,
-    "hit": 0.571,
+    "n": 70,
+    "hit": 0.543,
     "pred": 0.568
    },
    {
     "group": "[0.58, 0.62)",
-    "n": 18,
-    "hit": 0.667,
-    "pred": 0.595
+    "n": 22,
+    "hit": 0.636,
+    "pred": 0.593
    },
    {
     "group": "[0.66, 1.0)",
@@ -131,8 +138,8 @@
    "model_prob": 0.6543,
    "market_prob": 0.5106,
    "projection": 6.47,
-   "actual": "",
-   "outcome": ""
+   "actual": 16.0,
+   "outcome": "miss"
   },
   {
    "date": "2026-12-23",
@@ -150,8 +157,8 @@
    "model_prob": 0.6696,
    "market_prob": 0.5208,
    "projection": 6.11,
-   "actual": "",
-   "outcome": ""
+   "actual": 3.0,
+   "outcome": "hit"
   },
   {
    "date": "2026-12-23",
@@ -169,8 +176,8 @@
    "model_prob": 0.7246,
    "market_prob": 0.5192,
    "projection": 6.22,
-   "actual": "",
-   "outcome": ""
+   "actual": 16.0,
+   "outcome": "miss"
   },
   {
    "date": "2026-12-23",
@@ -188,8 +195,8 @@
    "model_prob": 0.6896,
    "market_prob": 0.5249,
    "projection": 9.98,
-   "actual": "",
-   "outcome": ""
+   "actual": 19.0,
+   "outcome": "miss"
   },
   {
    "date": "2026-12-23",
@@ -207,8 +214,8 @@
    "model_prob": 0.7088,
    "market_prob": 0.5118,
    "projection": 19.22,
-   "actual": "",
-   "outcome": ""
+   "actual": 24.0,
+   "outcome": "hit"
   },
   {
    "date": "2026-12-23",
@@ -226,8 +233,8 @@
    "model_prob": 0.6192,
    "market_prob": "",
    "projection": 16.3,
-   "actual": "",
-   "outcome": ""
+   "actual": 17.0,
+   "outcome": "hit"
   },
   {
    "date": "2026-12-23",
@@ -245,8 +252,8 @@
    "model_prob": 0.7221,
    "market_prob": 0.5309,
    "projection": 19.01,
-   "actual": "",
-   "outcome": ""
+   "actual": 8.0,
+   "outcome": "hit"
   },
   {
    "date": "2026-12-23",
@@ -264,8 +271,8 @@
    "model_prob": 0.7117,
    "market_prob": 0.4969,
    "projection": 14.75,
-   "actual": "",
-   "outcome": ""
+   "actual": 21.0,
+   "outcome": "miss"
   },
   {
    "date": "2026-12-23",
@@ -283,8 +290,8 @@
    "model_prob": 0.7158,
    "market_prob": 0.4888,
    "projection": 3.14,
-   "actual": "",
-   "outcome": ""
+   "actual": 8.0,
+   "outcome": "miss"
   },
   {
    "date": "2026-12-23",
@@ -302,8 +309,8 @@
    "model_prob": 0.6219,
    "market_prob": 0.5378,
    "projection": 8.84,
-   "actual": "",
-   "outcome": ""
+   "actual": 12.0,
+   "outcome": "miss"
   },
   {
    "date": "2026-12-23",
@@ -321,8 +328,8 @@
    "model_prob": 0.6359,
    "market_prob": 0.5205,
    "projection": 31.56,
-   "actual": "",
-   "outcome": ""
+   "actual": 17.0,
+   "outcome": "miss"
   },
   {
    "date": "2026-12-22",
