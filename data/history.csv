@@ -93,3 +93,9 @@ date,id,player,player_id,team,opp,game,market,stat,line,side,prob,model_prob,mar
 2026-12-23,4351851-player_points,Anfernee Simons,4351851,PHI,HOU,401910179,player_points,Points,10.5,Under,0.5672,0.6219,0.5378,8.84,12.0,miss
 2026-12-23,4431671-player_points_rebounds_assists,Jaden McDaniels,4431671,MIN,MIL,401910181,player_points_rebounds_assists,Pts+Rebs+Asts,26.5,Over,0.5609,0.6359,0.5205,31.56,17.0,miss
 2026-12-23,4702352-player_points,Kobe Sanders,4702352,LAC,GS,401910186,player_points,Points,8.5,Under,0.5609,0.6543,0.5106,6.47,16.0,miss
+2026-12-25,4277811-player_points_rebounds_assists,Collin Sexton,4277811,LAL,PHI,401909099,player_points_rebounds_assists,Pts+Rebs+Asts,19.0,Under,0.5743,0.6815,0.5166,14.52,,
+2026-12-25,3917376-player_points,Jaylen Brown,3917376,PHI,LAL,401909099,player_points,Points,22.5,Under,0.5701,0.6729,0.5148,18.29,,
+2026-12-25,4592691-player_points_rebounds_assists,Jake LaRavia,4592691,LAL,PHI,401909099,player_points_rebounds_assists,Pts+Rebs+Asts,14.5,Over,0.5676,0.5596,0.5719,16.21,,
+2026-12-25,4397014-player_points_rebounds_assists,Quentin Grimes,4397014,LAL,PHI,401909099,player_points_rebounds_assists,Pts+Rebs+Asts,26.5,Under,0.5649,0.6701,0.5083,20.59,,
+2026-12-25,4431678-player_points,Tyrese Maxey,4431678,PHI,LAL,401909099,player_points,Points,25.5,Under,0.5622,0.6391,0.5209,22.38,,
+2026-12-25,4709138-player_points,Brandin Podziemski,4709138,GS,DEN,401909101,player_points,Points,15.5,Over,0.5615,0.6611,0.5079,20.12,,
