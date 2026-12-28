@@ -105,18 +105,21 @@ date,id,player,player_id,team,opp,game,market,stat,line,side,prob,model_prob,mar
 2026-12-26,3064290-player_points,Aaron Gordon,3064290,LAC,MEM,401910194,player_points,Points,13.5,Under,0.5673,0.6802,0.5066,10.2,10.0,hit
 2026-12-26,3913176-player_points,Brandon Ingram,3913176,LAC,MEM,401910194,player_points,Points,19.5,Under,0.5623,0.6511,0.5144,16.06,19.0,hit
 2026-12-26,6478-player_points,Nikola Vucevic,6478,ORL,TOR,401910191,player_points,Points,10.5,Under,0.5609,0.6672,0.5036,7.72,7.0,hit
-2026-12-27,4433137-player_points_rebounds_assists,Ziaire Williams,4433137,LAL,MEM,401910206,player_points_rebounds_assists,Pts+Rebs+Asts,12.5,Under,0.6111,0.5901,0.6224,11.35,,
-2026-12-27,2991043-player_points,Caris LeVert,2991043,MIL,ORL,401910199,player_points,Points,6.5,Under,0.61,0.7591,0.5298,3.18,,
-2026-12-27,3064560-player_points_rebounds_assists,Luke Kornet,3064560,SA,ATL,401910202,player_points_rebounds_assists,Pts+Rebs+Asts,15.5,Under,0.607,0.7792,0.5143,8.1,,
-2026-12-27,5159925-player_points,Nikola Topic,5159925,OKC,HOU,401910195,player_points,Points,10.5,Under,0.6061,0.7525,0.5273,5.78,,
-2026-12-27,5254165-player_points_rebounds_assists,Keaton Wagler,5254165,LAC,PHI,401910205,player_points_rebounds_assists,Pts+Rebs+Asts,23.0,Under,0.581,0.7073,0.5129,17.37,,
-2026-12-27,4278580-player_points,Sandro Mamukelashvili,4278580,LAL,MEM,401910206,player_points,Points,6.5,Under,0.5794,0.6221,,5.44,,
-2026-12-27,3936099-player_points_rebounds_assists,Derrick Jones Jr.,3936099,DEN,IND,401910203,player_points_rebounds_assists,Pts+Rebs+Asts,18.5,Under,0.5766,0.6178,,16.4,,
-2026-12-27,5241364-player_points_rebounds_assists,Bennett Stirtz,5241364,OKC,HOU,401910195,player_points_rebounds_assists,Pts+Rebs+Asts,19.5,Under,0.5744,0.672,0.5219,15.46,,
-2026-12-27,4397014-player_points,Quentin Grimes,4397014,LAL,MEM,401910206,player_points,Points,18.5,Under,0.5744,0.7013,0.5061,12.68,,
-2026-12-27,4066218-player_points,Grant Williams,4066218,CHA,MIA,401910197,player_points,Points,9.5,Under,0.5737,0.6379,0.5391,7.67,,
-2026-12-27,4431736-player_points_rebounds_assists,Toumani Camara,4431736,POR,DET,401910201,player_points_rebounds_assists,Pts+Rebs+Asts,19.5,Over,0.5737,0.6134,,23.26,,
-2026-12-27,4277811-player_points_rebounds_assists,Collin Sexton,4277811,LAL,MEM,401910206,player_points_rebounds_assists,Pts+Rebs+Asts,17.5,Under,0.573,0.6819,0.5144,13.63,,
-2026-12-27,4065778-player_points_rebounds_assists,Max Strus,4065778,LAC,PHI,401910205,player_points_rebounds_assists,Pts+Rebs+Asts,17.5,Under,0.5705,0.6085,,15.47,,
-2026-12-27,6478-player_points_rebounds_assists,Nikola Vucevic,6478,ORL,MIL,401910199,player_points_rebounds_assists,Pts+Rebs+Asts,22.5,Under,0.5673,0.6545,0.5203,18.13,,
-2026-12-27,4277869-player_points_rebounds_assists,Jose Alvarado,4277869,NY,BKN,401910198,player_points_rebounds_assists,Pts+Rebs+Asts,9.5,Under,0.5659,0.6014,,8.44,,
+2026-12-27,4433137-player_points_rebounds_assists,Ziaire Williams,4433137,LAL,MEM,401910206,player_points_rebounds_assists,Pts+Rebs+Asts,12.5,Under,0.6111,0.5901,0.6224,11.35,16.0,miss
+2026-12-27,2991043-player_points,Caris LeVert,2991043,MIL,ORL,401910199,player_points,Points,6.5,Under,0.61,0.7591,0.5298,3.18,,void
+2026-12-27,3064560-player_points_rebounds_assists,Luke Kornet,3064560,SA,ATL,401910202,player_points_rebounds_assists,Pts+Rebs+Asts,15.5,Under,0.607,0.7792,0.5143,8.1,9.0,hit
+2026-12-27,5159925-player_points,Nikola Topic,5159925,OKC,HOU,401910195,player_points,Points,10.5,Under,0.6061,0.7525,0.5273,5.78,20.0,miss
+2026-12-27,5254165-player_points_rebounds_assists,Keaton Wagler,5254165,LAC,PHI,401910205,player_points_rebounds_assists,Pts+Rebs+Asts,23.0,Under,0.581,0.7073,0.5129,17.37,29.0,miss
+2026-12-27,4278580-player_points,Sandro Mamukelashvili,4278580,LAL,MEM,401910206,player_points,Points,6.5,Under,0.5794,0.6221,,5.44,6.0,hit
+2026-12-27,3936099-player_points_rebounds_assists,Derrick Jones Jr.,3936099,DEN,IND,401910203,player_points_rebounds_assists,Pts+Rebs+Asts,18.5,Under,0.5766,0.6178,,16.4,11.0,hit
+2026-12-27,5241364-player_points_rebounds_assists,Bennett Stirtz,5241364,OKC,HOU,401910195,player_points_rebounds_assists,Pts+Rebs+Asts,19.5,Under,0.5744,0.672,0.5219,15.46,32.0,miss
+2026-12-27,4397014-player_points,Quentin Grimes,4397014,LAL,MEM,401910206,player_points,Points,18.5,Under,0.5744,0.7013,0.5061,12.68,23.0,miss
+2026-12-27,4066218-player_points,Grant Williams,4066218,CHA,MIA,401910197,player_points,Points,9.5,Under,0.5737,0.6379,0.5391,7.67,19.0,miss
+2026-12-27,4431736-player_points_rebounds_assists,Toumani Camara,4431736,POR,DET,401910201,player_points_rebounds_assists,Pts+Rebs+Asts,19.5,Over,0.5737,0.6134,,23.26,38.0,hit
+2026-12-27,4277811-player_points_rebounds_assists,Collin Sexton,4277811,LAL,MEM,401910206,player_points_rebounds_assists,Pts+Rebs+Asts,17.5,Under,0.573,0.6819,0.5144,13.63,13.0,hit
+2026-12-27,4065778-player_points_rebounds_assists,Max Strus,4065778,LAC,PHI,401910205,player_points_rebounds_assists,Pts+Rebs+Asts,17.5,Under,0.5705,0.6085,,15.47,24.0,miss
+2026-12-27,6478-player_points_rebounds_assists,Nikola Vucevic,6478,ORL,MIL,401910199,player_points_rebounds_assists,Pts+Rebs+Asts,22.5,Under,0.5673,0.6545,0.5203,18.13,13.0,hit
+2026-12-27,4277869-player_points_rebounds_assists,Jose Alvarado,4277869,NY,BKN,401910198,player_points_rebounds_assists,Pts+Rebs+Asts,9.5,Under,0.5659,0.6014,,8.44,13.0,miss
+2026-12-28,3112335-player_points,Nikola Jokic,3112335,DEN,MIN,401910210,player_points,Points,25.5,Under,0.5918,0.75,0.5066,18.69,,
+2026-12-28,4897262-player_points,Will Richard,4897262,GS,PHX,401910209,player_points,Points,7.5,Under,0.5747,0.6848,0.5154,5.05,,
+2026-12-28,3907497-player_points_rebounds_assists,Dejounte Murray,3907497,PHX,GS,401910209,player_points_rebounds_assists,Pts+Rebs+Asts,20.5,Under,0.5725,0.6707,0.5195,16.36,,
