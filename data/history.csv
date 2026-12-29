@@ -120,6 +120,11 @@ date,id,player,player_id,team,opp,game,market,stat,line,side,prob,model_prob,mar
 2026-12-27,4065778-player_points_rebounds_assists,Max Strus,4065778,LAC,PHI,401910205,player_points_rebounds_assists,Pts+Rebs+Asts,17.5,Under,0.5705,0.6085,,15.47,24.0,miss
 2026-12-27,6478-player_points_rebounds_assists,Nikola Vucevic,6478,ORL,MIL,401910199,player_points_rebounds_assists,Pts+Rebs+Asts,22.5,Under,0.5673,0.6545,0.5203,18.13,13.0,hit
 2026-12-27,4277869-player_points_rebounds_assists,Jose Alvarado,4277869,NY,BKN,401910198,player_points_rebounds_assists,Pts+Rebs+Asts,9.5,Under,0.5659,0.6014,,8.44,13.0,miss
-2026-12-28,3112335-player_points,Nikola Jokic,3112335,DEN,MIN,401910210,player_points,Points,25.5,Under,0.5918,0.75,0.5066,18.69,,
-2026-12-28,4897262-player_points,Will Richard,4897262,GS,PHX,401910209,player_points,Points,7.5,Under,0.5747,0.6848,0.5154,5.05,,
-2026-12-28,3907497-player_points_rebounds_assists,Dejounte Murray,3907497,PHX,GS,401910209,player_points_rebounds_assists,Pts+Rebs+Asts,20.5,Under,0.5725,0.6707,0.5195,16.36,,
+2026-12-28,3112335-player_points,Nikola Jokic,3112335,DEN,MIN,401910210,player_points,Points,25.5,Under,0.5918,0.75,0.5066,18.69,32.0,miss
+2026-12-28,4897262-player_points,Will Richard,4897262,GS,PHX,401910209,player_points,Points,7.5,Under,0.5747,0.6848,0.5154,5.05,4.0,hit
+2026-12-28,3907497-player_points_rebounds_assists,Dejounte Murray,3907497,PHX,GS,401910209,player_points_rebounds_assists,Pts+Rebs+Asts,20.5,Under,0.5725,0.6707,0.5195,16.36,31.0,miss
+2026-12-29,3064290-player_points,Aaron Gordon,3064290,LAC,IND,401910213,player_points,Points,14.5,Under,0.5939,0.7364,0.5172,9.53,,
+2026-12-29,3913176-player_points,Brandon Ingram,3913176,LAC,IND,401910213,player_points,Points,19.5,Under,0.5908,0.6883,0.5383,14.93,,
+2026-12-29,6478-player_points,Nikola Vucevic,6478,ORL,CHA,401910212,player_points,Points,9.5,Under,0.5767,0.6645,0.5294,7.01,,
+2026-12-29,4395712-player_points_rebounds_assists,Andrew Nembhard,4395712,IND,LAC,401910213,player_points_rebounds_assists,Pts+Rebs+Asts,25.5,Under,0.5726,0.6592,0.5259,21.68,,
+2026-12-29,4278039-player_points_rebounds_assists,Nickeil Alexander-Walker,4278039,ATL,CHI,401910211,player_points_rebounds_assists,Pts+Rebs+Asts,29.5,Under,0.569,0.6443,0.5284,25.82,,
